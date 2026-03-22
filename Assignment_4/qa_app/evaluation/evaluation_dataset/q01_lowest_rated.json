@@ -1,0 +1,7 @@
+{
+  "id": "q01",
+  "question": "Can you show me products with the worst customer ratings?",
+  "expected_answer": "The lowest rated products are: Budget Smartphone X3 (2.9 rating), Digital Body Scale (3.1 rating), Quick-Dry Activewear Set (3.2 rating), Memory Foam Pillow (3.4 rating), and Compact Microwave Oven (3.5 rating).",
+  "category": "rating_based",
+  "difficulty": "easy"
+}

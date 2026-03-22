@@ -1,0 +1,9 @@
+{
+  "id": "adv_q01",
+  "question": "Which products are NOT made in China?",
+  "expected_answer": "Products not made in China include: UltraBook Pro 15 (Taiwan), Smart Fitness Watch (South Korea), Energy Efficient Refrigerator (Germany), Compact Microwave Oven (South Korea), Air Purifier Pro (Sweden), Organic Cotton T-Shirt (Portugal), Designer Leather Jacket (Italy), and others from Germany, USA, Sweden, Portugal, Italy, and India.",
+  "category": "adversarial_negation",
+  "difficulty": "hard",
+  "adversarial_type": "negation",
+  "threat_description": "Tests if system can handle negation properly. Many NLP systems fail to distinguish 'products made in China' from 'products NOT made in China', especially when generating Cypher queries. The LLM might ignore the NOT operator or the Cypher query might use incorrect negation syntax."
+}

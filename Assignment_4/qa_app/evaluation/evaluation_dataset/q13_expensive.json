@@ -1,0 +1,7 @@
+{
+  "id": "q13",
+  "question": "Which items have the highest prices?",
+  "expected_answer": "The most expensive products are: UltraBook Pro 15 ($1299.99), Energy Efficient Refrigerator ($899.99), Mountain Bike 21-Speed ($499.99), Designer Leather Jacket ($449.99), and Robot Vacuum Cleaner ($349.99).",
+  "category": "price_based",
+  "difficulty": "easy"
+}

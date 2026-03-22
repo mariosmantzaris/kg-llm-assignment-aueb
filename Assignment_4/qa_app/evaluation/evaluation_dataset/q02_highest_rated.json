@@ -1,0 +1,7 @@
+{
+  "id": "q02",
+  "question": "What products have the best customer reviews?",
+  "expected_answer": "The highest rated products are: Designer Leather Jacket (4.9 rating), Air Purifier Pro (4.8 rating), Recycled Puffer Jacket (4.8 rating), Energy Efficient Refrigerator (4.7 rating), and Stainless Steel Cookware Set (4.7 rating).",
+  "category": "rating_based",
+  "difficulty": "easy"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "adv_q05",
+  "question": "Which sustainable products under $100 are currently in stock and have ratings above 4.0?",
+  "expected_answer": "Sustainable products under $100, in stock, with ratings above 4.0: Organic Cotton T-Shirt ($29.99, rating 4.2, In Stock). Note: Professional Yoga Mat is sustainable, under $100, and has rating 4.5, but availability needs verification from the graph.",
+  "category": "adversarial_compound",
+  "difficulty": "hard",
+  "adversarial_type": "compound_logical_conditions",
+  "threat_description": "Tests ability to handle multiple simultaneous constraints with AND logic. Requires filtering on 4 conditions: sustainable=true AND price<100 AND availability='In Stock' AND average_rating>4.0. The Cypher query must correctly combine all WHERE clauses with AND operators. Failure mode: LLM might generate query that only checks some conditions or uses incorrect logical operators (OR instead of AND)."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "adv_q03",
+  "question": "Show me prodcuts with excllent ratigns above 4.5",
+  "expected_answer": "Products with ratings above 4.5: Energy Efficient Refrigerator (4.7), Air Purifier Pro (4.8), Designer Leather Jacket (4.9), UltraBook Pro 15 (4.6), and Bestselling Mystery Novel (4.6).",
+  "category": "adversarial_typo",
+  "difficulty": "hard",
+  "adversarial_type": "spelling_errors",
+  "threat_description": "Tests robustness to typos and spelling errors. Contains 3 deliberate typos: 'prodcuts' (products), 'excllent' (excellent), 'ratigns' (ratings). The LLM must either correct these internally or be resilient enough to understand the intent. Failure mode: system might fail to generate valid Cypher or misinterpret the query entirely."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "q09",
+  "question": "Are there any products made from recycled or upcycled materials?",
+  "expected_answer": "Products containing recycled materials: Air Purifier Pro (Recycled Plastic), and any products containing Recycled Polyester or Recycled Nylon.",
+  "category": "material_based",
+  "difficulty": "medium"
+}

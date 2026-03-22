@@ -1,0 +1,7 @@
+{
+  "id": "q03",
+  "question": "I have a budget of $50, what can I buy?",
+  "expected_answer": "Products under $50 include: Organic Cotton T-Shirt ($29.99), Digital Body Scale ($34.99), Bamboo Cutting Board Set ($34.99), Smart LED Light Bulbs ($39.99), Memory Foam Pillow ($44.99), Professional Yoga Mat ($45.99), and Ceramic Dinner Plate Set ($49.99).",
+  "category": "price_based",
+  "difficulty": "easy"
+}

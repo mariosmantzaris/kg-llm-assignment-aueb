@@ -1,0 +1,7 @@
+{
+  "id": "q23",
+  "question": "Show me products with customer ratings greater than 4.5.",
+  "expected_answer": "Products with ratings above 4.5: UltraBook Pro 15 (4.6), Energy Efficient Refrigerator (4.7), Air Purifier Pro (4.8), Designer Leather Jacket (4.9), Adjustable Dumbbells (4.6), Stainless Steel Cookware Set (4.7), and Electric Toothbrush (4.6).",
+  "category": "rating_based",
+  "difficulty": "easy"
+}

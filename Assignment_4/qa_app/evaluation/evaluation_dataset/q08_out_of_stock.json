@@ -1,0 +1,7 @@
+{
+  "id": "q08",
+  "question": "What products are currently unavailable for purchase?",
+  "expected_answer": "The following products are out of stock: Adjustable Dumbbells and Hemp Canvas Boots.",
+  "category": "availability_based",
+  "difficulty": "easy"
+}

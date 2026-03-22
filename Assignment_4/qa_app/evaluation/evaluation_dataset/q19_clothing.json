@@ -1,0 +1,7 @@
+{
+  "id": "q19",
+  "question": "Can you show me the available clothing items?",
+  "expected_answer": "Available clothing: Organic Cotton T-Shirt, Designer Leather Jacket, Athletic Running Shoes, Wool Winter Coat, and Quick-Dry Activewear Set.",
+  "category": "category_based",
+  "difficulty": "easy"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "q11",
+  "question": "Do you have any German-made products?",
+  "expected_answer": "Products made in Germany: Energy Efficient Refrigerator and Stainless Steel Cookware Set.",
+  "category": "origin_based",
+  "difficulty": "easy"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "q12",
+  "question": "Can you list the home appliances in the catalog?",
+  "expected_answer": "Available home appliances: Energy Efficient Refrigerator, Robot Vacuum Cleaner, Compact Microwave Oven, and Air Purifier Pro.",
+  "category": "category_based",
+  "difficulty": "easy"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "q24",
+  "question": "List the products in the sports and outdoors category.",
+  "expected_answer": "Sports and outdoors products: Professional Yoga Mat, Camping Tent 4-Person, Adjustable Dumbbells, and Mountain Bike 21-Speed.",
+  "category": "category_based",
+  "difficulty": "easy"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "adv_q04",
+  "question": "What's the best deal?",
+  "expected_answer": "This question is ambiguous. 'Best deal' could mean: lowest price (Organic Cotton T-Shirt at $29.99), highest rating per dollar (Air Purifier Pro with 4.8 rating at $279.99), or best value considering multiple factors. Without clarification, cannot provide a definitive answer from the knowledge graph.",
+  "category": "adversarial_ambiguity",
+  "difficulty": "hard",
+  "adversarial_type": "semantic_ambiguity",
+  "threat_description": "Tests how system handles ambiguous/underspecified queries. 'Best deal' has no clear mapping to graph properties - it could mean lowest price, highest rating, best rating-to-price ratio, or something else. The system should either ask for clarification or acknowledge the ambiguity. Failure mode: system might hallucinate a definition of 'best deal' or return arbitrary results."
+}

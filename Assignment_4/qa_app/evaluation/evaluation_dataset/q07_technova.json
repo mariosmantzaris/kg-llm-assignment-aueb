@@ -1,0 +1,7 @@
+{
+  "id": "q07",
+  "question": "I like the TechNova brand, what items do they sell here?",
+  "expected_answer": "TechNova makes: UltraBook Pro 15 and Mountain Bike 21-Speed.",
+  "category": "brand_based",
+  "difficulty": "easy"
+}

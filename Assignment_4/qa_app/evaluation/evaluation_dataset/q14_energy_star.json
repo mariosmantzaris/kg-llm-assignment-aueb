@@ -1,0 +1,7 @@
+{
+  "id": "q14",
+  "question": "Show me items with Energy Star certification.",
+  "expected_answer": "Energy Star certified products: Energy Efficient Refrigerator, Air Purifier Pro, and Smart LED Light Bulbs.",
+  "category": "certification_based",
+  "difficulty": "medium"
+}

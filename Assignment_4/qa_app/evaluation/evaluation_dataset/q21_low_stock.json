@@ -1,0 +1,7 @@
+{
+  "id": "q21",
+  "question": "What items are running low on inventory?",
+  "expected_answer": "Products with low stock: Smart Fitness Watch, Designer Leather Jacket, Mountain Bike 21-Speed, and Hair Dryer Professional.",
+  "category": "availability_based",
+  "difficulty": "easy"
+}

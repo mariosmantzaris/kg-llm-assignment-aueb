@@ -1,0 +1,9 @@
+{
+  "id": "adv_q02",
+  "question": "What are the cheapest items available?",
+  "expected_answer": "The cheapest items are: Organic Cotton T-Shirt ($29.99), Professional Yoga Mat ($39.99), Gardening Tool Set ($44.99), Stainless Steel Cookware Set ($69.99), and Portable Bluetooth Speaker ($79.99).",
+  "category": "adversarial_synonym",
+  "difficulty": "medium",
+  "adversarial_type": "synonym_paraphrase",
+  "threat_description": "Tests if system can handle synonym/paraphrase variations. 'Cheapest items' should map to 'lowest price products', but the schema uses 'price' property. The LLM must understand that 'items' = 'products' and 'cheapest' means sorting by price ascending. Failure mode: system might not recognize the semantic equivalence."
+}

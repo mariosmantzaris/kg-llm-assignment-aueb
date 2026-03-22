@@ -1,0 +1,7 @@
+{
+  "id": "q04",
+  "question": "I'm looking for gadgets and electronic devices, what do you have?",
+  "expected_answer": "Available electronics include: UltraBook Pro 15 ($1299.99, 4.6 rating), Wireless Noise-Cancelling Headphones ($249.99, 4.3 rating), Smart Fitness Watch ($199.99, 3.8 rating), Portable Bluetooth Speaker ($79.99, 4.1 rating), and Budget Smartphone X3 ($299.99, 2.9 rating).",
+  "category": "category_based",
+  "difficulty": "easy"
+}

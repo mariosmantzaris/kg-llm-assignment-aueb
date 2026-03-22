@@ -1,0 +1,29 @@
+# Assignment documents (content is captured in READMEs)
+*.pdf
+*.docx
+
+# Credentials & environment
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Generated runtime output (recreated by running the pipeline)
+Assignment_3/main/output_files/
+Assignment_4/qa_app/rag_answers/
+
+# Submission archives
+*.zip

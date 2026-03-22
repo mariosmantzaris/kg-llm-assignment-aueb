@@ -1,0 +1,7 @@
+{
+  "id": "q17",
+  "question": "Can you find kitchen items that are safe for the dishwasher?",
+  "expected_answer": "Dishwasher safe kitchen products: Bamboo Cutting Board Set, Stainless Steel Cookware Set, and Ceramic Dinner Plate Set.",
+  "category": "feature_based",
+  "difficulty": "medium"
+}
