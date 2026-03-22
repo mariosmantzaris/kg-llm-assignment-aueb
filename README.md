@@ -28,7 +28,6 @@ Assignments/
 ├── Assignment_2/        # RDF/OWL ontology (movies domain)
 ├── Assignment_3/        # Entity extraction pipeline + evaluation
 ├── Assignment_4/        # KG-backed QA system (Neo4j + Ollama)
-└── Other/               # Reference materials and sample queries
 ```
 
 ---
